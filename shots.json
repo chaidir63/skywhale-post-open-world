@@ -1,0 +1,6 @@
+[
+ {"name":"1-flight.jpg","query":"?shot=cover"},
+ {"name":"2-post.jpg","query":"?shot=pickup"},
+ {"name":"3-landing.jpg","query":"?shot=delivery"},
+ {"name":"4-workshop.jpg","query":"?shot=workshop"}
+]
